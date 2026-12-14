@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "maciejclient",
+  "version": "${version}",
+  "name": "MaciejClient",
+  "description": "Wlasny klient z modulami i ClickGUI (singleplayer).",
+  "authors": ["Maciej"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.maciej.client.MaciejClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
